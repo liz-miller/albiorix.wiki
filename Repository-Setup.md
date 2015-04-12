@@ -13,7 +13,9 @@
 
 i.e. if your name is joe, use this command:
 `$ git checkout -b joe`
+
 2. You are now working in your branch. 
+
 3. To switch which branch you are in, use this command, where xxxx is the existing branch you want to switch to:
 `$ git checkout xxxx`
 i.e. to change back to the master branch, use this command:
