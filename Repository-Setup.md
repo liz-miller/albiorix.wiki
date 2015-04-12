@@ -7,7 +7,7 @@
 3. Login with your Github username and password.
 4. This will create a local copy of the albiorix repo.
 
-## Creating your own Branch (call it your name in all lowercase)
+## Creating your own Branch (call it your first name in all lowercase)
 1. Type in the following command, where xxxx is the name of the branch you want to create:
 `$ git checkout -b xxxx`
 
