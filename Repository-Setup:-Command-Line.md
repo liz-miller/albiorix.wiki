@@ -1,3 +1,5 @@
+UPDATE: use this configuration for command-line configuration.
+
 # Setup the Repository: Use these instructions for UNIX-based OS configuration
 
 ## Cloning the Repository
